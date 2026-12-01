@@ -22,7 +22,7 @@
 # `FROM` takes one or three arguments and rejects a trailing `# tag` outright (measured -- it is
 # a parse error, not a lint warning), so the `uses: ...@sha # vX.Y.Z` idiom every workflow file
 # here uses does NOT transfer. `name:tag@digest` is valid and records the same fact.
-FROM python:3.14-slim@sha256:a2b82f3c48559aa0a8446d9af49826b6e2b2016f4cd2afabfe6013ec53729170
+FROM python:3.15-slim@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
 
 # WeasyPrint's runtime shared libraries, plus an ssh CLIENT. NOT a Python dependency and not
 # makeable into one.
